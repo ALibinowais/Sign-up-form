@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-background">
+
+    <div id="auth-container" class="auth-card">
+
+        <h1 id="form-title" class="form-title">Sign Up</h1>
+
+        <div id="message-box" class="message-box hidden"></div>
+
+        <form id="auth-form" class="form-container">
+
+            <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" required class="form-input" placeholder="Enter Your Email">
+            </div>
+
+            <div class="form-group">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" id="password" name="password" required class="form-input"
+                    placeholder="Minimum 6 characters">
+            </div>
+
+            <button type="submit" id="submit-button" class="submit-button">
+                Sign Up
+            </button>
+        </form>
+
+        <p class="toggle-text">
+            Already have an account?
+            <button id="toggle-mode-button" type="button" class="toggle-button">
+                Log In
+            </button>
+        </p>
+    </div>
+
+</body>
+<script src="./app.js"></script>
+
+</html>
